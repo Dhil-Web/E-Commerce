@@ -1,0 +1,1 @@
+{"order_date": "date", "product_id": "str", "total_orders": "int64", "total_qty_sold": "int64", "net_revenue": "float64", "total_cogs": "float64", "net_profit": "float64", "profit_margin_pct": "float64"}
